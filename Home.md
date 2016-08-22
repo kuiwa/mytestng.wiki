@@ -6,7 +6,7 @@ This is a `test`.
 
 
 ----{python}
-print "Hello world!"
+`print "Hello world!"`
 ----
 
 Enjoy it!
