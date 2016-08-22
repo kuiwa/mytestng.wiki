@@ -5,7 +5,7 @@ Welcome to the mytestng wiki!
 This is a `test`.
 
 ~~~~{java}
-println "Hello world!"
+println("Hello world!")
 ~~~~
 
 Enjoy it!
