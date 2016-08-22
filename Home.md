@@ -4,8 +4,7 @@ Welcome to the mytestng wiki!
 
 This is a `test`.
 
-
-----{python}
+~~~~{python}
 `print "Hello world!"`
 ----
 
