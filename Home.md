@@ -4,7 +4,7 @@ Welcome to the mytestng wiki!
 
 This is a `test`.
 
-~~~~{java}
+~~~~{python}
 System.out.println("Hello world!");
 ~~~~
 
